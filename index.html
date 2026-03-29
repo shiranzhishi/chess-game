@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>国际象棋游戏</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="game-container">
+    <h1>国际象棋</h1>
+    <div class="top-content">
+      <div class="status">轮到白方下棋</div> <button id="restart-btn">重新开始</button>
+    </div>
+
+    <div id="chessboard"></div>
+
+    <div id="promotion-modal" class="modal">
+      <div class="modal-content">
+        <h3>选择升变棋子</h3>
+        <div class="promotion-options">
+          <div data-piece="queen">后</div>
+          <div data-piece="rook">车</div>
+          <div data-piece="bishop">象</div>
+          <div data-piece="knight">马</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 游戏脚本文件 (按依赖顺序加载) -->
+  <script src="game-utilities.js"></script>
+  <script src="game-rules.js"></script>
+  <script src="moves-validation.js"></script>
+  <script src="board-rendering.js"></script>
+  <script src="game-logic.js"></script>
+  <script src="ai-logic.js"></script>
+  <script src="game-initialization.js"></script>
+</body>
+
+</html>
